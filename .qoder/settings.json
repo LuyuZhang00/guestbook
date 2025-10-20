@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "ask": [
+      "Read(!/home/luyu/tmp-code/guestbook/**)",
+      "Edit(!/home/luyu/tmp-code/guestbook/**)"
+    ],
+    "allow": [
+      "Read(/home/luyu/tmp-code/guestbook/**)",
+      "Edit(/home/luyu/tmp-code/guestbook/**)"
+    ]
+  },
+  "memoryImport": {},
+  "monitoring": {}
+}
